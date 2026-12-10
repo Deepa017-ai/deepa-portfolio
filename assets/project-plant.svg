@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" font-family="Inter,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b6e73"/><stop offset="1" stop-color="#15a39f"/></linearGradient>
+<linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc46f"/><stop offset="1" stop-color="#2c8f4a"/></linearGradient></defs>
+<rect width="640" height="340" fill="url(#bg)"/>
+<circle cx="560" cy="40" r="90" fill="#fff" opacity=".07"/><circle cx="70" cy="320" r="110" fill="#fff" opacity=".06"/>
+<rect x="60" y="34" width="520" height="272" rx="16" fill="#fff"/>
+<rect x="60" y="34" width="520" height="30" rx="16" fill="#eaf7f7"/><rect x="60" y="48" width="520" height="16" fill="#eaf7f7"/>
+<circle cx="80" cy="49" r="5" fill="#f47b6b"/><circle cx="96" cy="49" r="5" fill="#f3c25b"/><circle cx="112" cy="49" r="5" fill="#5fc46f"/>
+<text x="140" y="53" font-size="11" fill="#5b7a80">Plant Disease Detection · Streamlit</text>
+<rect x="82" y="80" width="236" height="206" rx="12" fill="#e7f3ea"/>
+<path d="M200 262 C150 230 128 168 168 118 C186 98 214 96 232 112 C270 150 262 222 200 262Z" fill="url(#lf)"/>
+<path d="M200 258 C196 214 200 168 206 124" stroke="#d9f2de" stroke-width="3" fill="none"/>
+<path d="M200 214 L172 190 M200 190 L232 166 M200 166 L176 146 M201 232 L232 210" stroke="#d9f2de" stroke-width="2" fill="none"/>
+<circle cx="188" cy="176" r="9" fill="#8a5a2b" opacity=".85"/><circle cx="224" cy="200" r="7" fill="#8a5a2b" opacity=".85"/>
+<rect x="166" y="156" width="46" height="42" rx="4" fill="none" stroke="#f47b6b" stroke-width="3" stroke-dasharray="6 4"/>
+<rect x="166" y="138" width="86" height="17" rx="4" fill="#f47b6b"/><text x="172" y="150" font-size="10" font-weight="700" fill="#fff">Leaf Spot 94%</text>
+<text x="344" y="100" font-size="13" font-weight="700" fill="#0c2340">Prediction</text>
+<rect x="344" y="110" width="212" height="36" rx="8" fill="#fdecea"/><text x="356" y="133" font-size="13" font-weight="700" fill="#d9503f">Leaf Spot Disease</text>
+<text x="344" y="170" font-size="11" fill="#5b7a80">Model confidence (CNN)</text>
+<rect x="344" y="178" width="212" height="8" rx="4" fill="#e3eef0"/><rect x="344" y="178" width="199" height="8" rx="4" fill="#12979b"/>
+<text x="344" y="208" font-size="11" fill="#5b7a80">Other classes</text>
+<rect x="344" y="216" width="212" height="6" rx="3" fill="#e3eef0"/><rect x="344" y="216" width="9" height="6" rx="3" fill="#9bb"/>
+<rect x="344" y="230" width="212" height="6" rx="3" fill="#e3eef0"/><rect x="344" y="230" width="6" height="6" rx="3" fill="#9bb"/>
+<rect x="344" y="256" width="110" height="30" rx="15" fill="#12979b"/><text x="366" y="276" font-size="12" font-weight="600" fill="#fff">Upload Image</text>
+</svg>
